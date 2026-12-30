@@ -32,3 +32,5 @@ print("")
 print("-"*100)
 print(my_list4[5])
 print(my_list4[-2])
+
+# .extend([]) 

@@ -1,7 +1,7 @@
 # 문자열의 타입을 체크하는 함수 : isXXXXX
 
 str1 = "12345"
-str2 ="12345ffddds"
+str2 = "12345ffddds"
 str3 = "test"
 str4 = "테스트"
 str5 = "test123"

@@ -14,7 +14,8 @@ python_work/
 └── 99_exam/           # 연습 문제
     ├── basic/
     ├── datastructure/
-    └── statement/
+    ├── statement/
+    └── review/        # 복습용 예제와 연습문제 (answer/ 에 정답)
 ```
 
 ## 학습 내용
@@ -50,7 +51,10 @@ python_work/
 | 파일 | 내용 |
 |------|------|
 | `list_test1.py` | 리스트 기본(생성, 다양한 타입 저장) |
-| `list_test2.py` | `list()`와 `[]`로 리스트 생성, `len()` |
+| `list_test2.py` | `list()`와 `[]`로 리스트 생성, `len()`, `range()`/문자열을 리스트로 변환, 인덱스(양수/음수) |
+| `list_test3.py` | 리스트 메서드: `append`, `insert`, `remove`, `pop`, `sort`, `reverse`, `reversed()` |
+| `list_slicing_test.py` | 리스트 슬라이싱 `[시작:끝:간격]` |
+| `list_func_test1.py` | 집계 함수 `len`, `sum`, `max`, `min`, `in` / `not in` 연산자 |
 
 ## 연습 문제 (99_exam)
 
@@ -66,6 +70,9 @@ python_work/
 |------|------|
 | `list_exam1.py` | 리스트에 점수를 저장하고 총합과 평균 계산 |
 | `list_exam2.py` | `python programming` 문자열을 `for`문으로 정방향·역방향 출력 (문자열/리스트 변환) |
+| `list_exam3.py` | 요소 개수와 값을 입력받아 리스트 작성, 정방향·역방향 출력, 합계·평균 |
+| `list_exam3_1.py` | 위 문제를 `append`와 `isdigit()`으로 숫자/문자 구분해 처리 |
+| `list_exam4.py` | 학생 리스트 만들기: `extend`, 요소 변경(`index`), 슬라이싱, `sort` |
 | `python기본예제.pdf` | 파이썬 기본 예제 문제 자료 |
 
 ### statement
@@ -79,6 +86,22 @@ python_work/
 | `for_exam2.py` | 문자열 함수로 A~Z 출력 |
 | `multi_for_exam.py` | 중첩 `for`로 전체 구구단 출력 |
 | `multi_for_exam2.py` | 중첩 `for`를 이용한 문자 패턴 출력 |
+
+### review — 복습용 예제 (집에서 혼자 복습)
+문제 파일은 `# 여기에 작성` 부분에 직접 코드를 쓰고, 막히면 `answer/` 의 같은 이름 파일을 참고합니다.
+
+| 파일 | 내용 |
+|------|------|
+| `review1_basic.py` | 기초: 출력 포맷, 연산자, `input`, 변수 교환 |
+| `review2_string.py` | 문자열 메서드, 검색, 슬라이싱 |
+| `review3_if.py` | `if` / `elif` / `else`, 윤년 판별 등 |
+| `review4_for.py` | `for`, `range`, 중첩 `for`, 구구단 · 별 찍기 |
+| `review5_list.py` | 리스트 기초: 인덱스, `len`, `for`, 집계 |
+| `review6_list_study.py` | **학습용**: 실행하며 "예상 결과"와 비교해 이해하는 리스트 메서드·슬라이싱·집계 예제 |
+| `review7_list_practice.py` | 리스트 메서드·슬라이싱·집계 응용 연습문제 |
+| `answer/` | 위 문제들의 정답 (`review6` 은 학습용이라 정답 없음) |
+
+**추천 복습 순서**: `03_datastructure` 의 수업 파일 읽기 → `review6_list_study.py` 실행해 보기 → `review7_list_practice.py` 풀기 → `answer/` 로 확인
 
 ## 다른 PC에서 처음 받기 (GitHub → 로컬)
 
