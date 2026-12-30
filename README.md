@@ -65,6 +65,7 @@ python_work/
 | 파일 | 문제 |
 |------|------|
 | `list_exam1.py` | 리스트에 점수를 저장하고 총합과 평균 계산 |
+| `list_exam2.py` | `python programming` 문자열을 `for`문으로 정방향·역방향 출력 (문자열/리스트 변환) |
 | `python기본예제.pdf` | 파이썬 기본 예제 문제 자료 |
 
 ### statement
