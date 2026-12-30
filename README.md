@@ -127,6 +127,42 @@ git config --global user.email "이메일"
 > 💡 여러 PC에서 작업할 때는 **작업 시작 전 `git pull`**, **작업 종료 후 `git push`** 를 습관화하면 충돌을 줄일 수 있습니다.
 > push 시 GitHub 로그인(브라우저 인증 또는 토큰)을 요구할 수 있습니다.
 
+## 파일 수정 후 GitHub에 올리기 (로컬 → GitHub)
+
+폴더의 파일을 수정한 시점부터 GitHub에 올리기까지의 순서입니다.
+
+### 1. 변경 내용 확인
+```bash
+git status    # 수정된 파일, 새 파일 목록 확인
+git diff      # (선택) 변경 내용 상세 확인
+```
+
+### 2. 스테이징 (커밋할 파일 선택)
+```bash
+git add .               # 변경된 모든 파일
+git add README.md       # 특정 파일만
+```
+
+### 3. 커밋 (변경 내용 기록)
+```bash
+git commit -m "변경 내용을 설명하는 메시지"
+```
+
+### 4. GitHub에 올리기
+```bash
+git push
+```
+
+### 요약
+```
+git status → git add . → git commit -m "메시지" → git push
+```
+
+### 참고
+- 다른 PC에서도 작업했다면 시작 전에 `git pull`로 최신 내용을 먼저 받습니다.
+- push가 `rejected`로 거부되면 `git pull`로 원격 변경을 합친 뒤 다시 `git push` 합니다.
+- GitHub 로그인(브라우저 인증 또는 토큰)을 요구하면 한 번 인증하면 됩니다.
+
 ## 실행 방법
 
 ```bash
