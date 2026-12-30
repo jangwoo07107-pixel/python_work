@@ -79,6 +79,54 @@ python_work/
 | `multi_for_exam.py` | 중첩 `for`로 전체 구구단 출력 |
 | `multi_for_exam2.py` | 중첩 `for`를 이용한 문자 패턴 출력 |
 
+## 다른 PC에서 처음 받기 (GitHub → 로컬)
+
+다른 데스크탑에서 GitHub에 올라간 내용을 **처음** 내려받을 때의 순서입니다.
+
+### 1. Git 설치 확인
+```bash
+git --version
+```
+설치되어 있지 않다면 https://git-scm.com 에서 설치합니다.
+
+### 2. 작업할 폴더로 이동
+```bash
+cd C:\00_aix_21\work
+```
+(원하는 위치로 이동하면 됩니다.)
+
+### 3. 저장소 복제 (clone)
+```bash
+git clone https://github.com/jangwoo07107-pixel/python_work.git
+```
+`python_work` 폴더가 생성되며 전체 내용과 커밋 이력이 내려받아집니다.
+
+### 4. 폴더 이동 및 확인
+```bash
+cd python_work
+git status
+git log --oneline
+```
+
+### 5. 사용자 정보 설정 (처음 한 번만)
+커밋을 하려면 이름과 이메일 설정이 필요합니다.
+```bash
+git config --global user.name "이름"
+git config --global user.email "이메일"
+```
+
+### 6. 이후 작업 흐름
+| 상황 | 명령어 |
+|------|--------|
+| 작업 시작 전 최신 내용 받기 | `git pull` |
+| 변경 파일 확인 | `git status` |
+| 변경 파일 스테이징 | `git add .` |
+| 커밋 | `git commit -m "메시지"` |
+| GitHub에 올리기 | `git push` |
+
+> 💡 여러 PC에서 작업할 때는 **작업 시작 전 `git pull`**, **작업 종료 후 `git push`** 를 습관화하면 충돌을 줄일 수 있습니다.
+> push 시 GitHub 로그인(브라우저 인증 또는 토큰)을 요구할 수 있습니다.
+
 ## 실행 방법
 
 ```bash
