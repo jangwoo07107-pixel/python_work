@@ -9,3 +9,5 @@ print(my_list2)
 
 print(len(my_list1))
 print(len(my_list2))
+
+print()
