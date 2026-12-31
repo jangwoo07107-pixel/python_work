@@ -75,6 +75,7 @@ python_work/
 | `basic_exam4_1.py` | 함수로 만든 미니 계산기 (더하기·곱하기·빼기·나누기, `split()` 입력) |
 | `basic_exam4_2.py` | 용도(가정용·상업용·공업용)별 수도 요금과 부가세 계산 |
 | `basic_exam4_3.py` | 함수로 총합, 홀수의 합, 짝수의 합 구하기 |
+| `basic_exam4_4.py` | 정수를 입력받아 구구단 출력 (작성 중) |
 
 ### datastructure
 | 파일 | 문제 |
@@ -92,6 +93,8 @@ python_work/
 | `function_exam1.py` | 짝수 판별, 양수의 합, 학점 판정 함수와 주급 계산 (딕셔너리 사용) |
 | `function_exam2.py` | 함수를 나눠 만든 주사위 대결 (딕셔너리로 값 공유) |
 | `function_exam3.py` | `function_exam2.py` 발전판: 주사위 베팅 게임 (함수 분리, 반환값, 라운드 기록) |
+| `function_exam4.py` | 도형(사각형·원·삼각형) 면적 구하기 메뉴 (처음 작성한 코드, 수정 전) |
+| `function_exam4_1.py` | 위 문제를 `return`하는 함수와 재귀 호출로 정리 (`while` 사용 예시는 주석 참고) |
 
 ### statement
 | 파일 | 문제 |
