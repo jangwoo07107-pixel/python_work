@@ -1,7 +1,7 @@
 # python_work
 
 파이썬 프로그래밍 학습 및 연습 예제 파일을 모아둔 저장소입니다.
-주제별 학습 예제(`00`~`03`)와 연습 문제(`99_exam`)로 구성되어 있습니다.
+주제별 학습 예제(`00`~`04`)와 연습 문제(`99_exam`)로 구성되어 있습니다.
 
 ## 폴더 구조
 
@@ -11,9 +11,11 @@ python_work/
 ├── 01_string/         # 문자열
 ├── 02_statement/      # 제어문 (조건문, 반복문)
 ├── 03_datastructure/  # 자료구조
+├── 04_function/       # 함수
 └── 99_exam/           # 연습 문제
     ├── basic/
     ├── datastructure/
+    ├── function/
     ├── statement/
     └── review/        # 복습용 예제와 연습문제 (answer/ 에 정답)
 ```
@@ -56,6 +58,12 @@ python_work/
 | `list_slicing_test.py` | 리스트 슬라이싱 `[시작:끝:간격]` |
 | `list_func_test1.py` | 집계 함수 `len`, `sum`, `max`, `min`, `in` / `not in` 연산자 |
 
+### 04_function — 함수
+| 파일 | 내용 |
+|------|------|
+| `function_test.py` | 함수 정의와 호출, `return`, 매개변수, 기본값 매개변수, 가변 매개변수(`*values`) |
+| `function_test2.py` | 기본값 매개변수와 키워드 인자(`mark='!'`) 호출 |
+
 ## 연습 문제 (99_exam)
 
 ### basic
@@ -64,6 +72,9 @@ python_work/
 | `basic_exam1.py` | 국어·영어·수학 점수의 총점과 평균 출력 |
 | `basic_exam2.py` | 위 문제를 `input`으로 점수를 입력받아 처리 |
 | `basic_exam3.py` | 총점·평균을 `%` 포맷, `format()`, f-string 3가지 방식으로 출력 |
+| `basic_exam4_1.py` | 함수로 만든 미니 계산기 (더하기·곱하기·빼기·나누기, `split()` 입력) |
+| `basic_exam4_2.py` | 용도(가정용·상업용·공업용)별 수도 요금과 부가세 계산 |
+| `basic_exam4_3.py` | 함수로 총합, 홀수의 합, 짝수의 합 구하기 |
 
 ### datastructure
 | 파일 | 문제 |
@@ -72,8 +83,15 @@ python_work/
 | `list_exam2.py` | `python programming` 문자열을 `for`문으로 정방향·역방향 출력 (문자열/리스트 변환) |
 | `list_exam3.py` | 요소 개수와 값을 입력받아 리스트 작성, 정방향·역방향 출력, 합계·평균 |
 | `list_exam3_1.py` | 위 문제를 `append`와 `isdigit()`으로 숫자/문자 구분해 처리 |
-| `list_exam4.py` | 학생 리스트 만들기: `extend`, 요소 변경(`index`), 슬라이싱, `sort` |
+| `list_exam4.py` | 학생 리스트 만들기: `extend`, 요소 변경(`index`), 슬라이싱, `sort`, `insert`, 리스트 안의 리스트(중첩 리스트) |
 | `python기본예제.pdf` | 파이썬 기본 예제 문제 자료 |
+
+### function
+| 파일 | 문제 |
+|------|------|
+| `function_exam1.py` | 짝수 판별, 양수의 합, 학점 판정 함수와 주급 계산 (딕셔너리 사용) |
+| `function_exam2.py` | 함수를 나눠 만든 주사위 대결 (딕셔너리로 값 공유) |
+| `function_exam3.py` | `function_exam2.py` 발전판: 주사위 베팅 게임 (함수 분리, 반환값, 라운드 기록) |
 
 ### statement
 | 파일 | 문제 |
@@ -193,4 +211,4 @@ git status → git add . → git commit -m "메시지" → git push
 python 00_basic/basic.py
 ```
 
-Python 3 환경에서 각 파일을 단독으로 실행할 수 있습니다. (`input()`을 사용하는 파일은 실행 시 값을 입력해야 합니다.)
+Python 3 환경에서(`function_exam1.py`, `function_exam2.py`는 f-string 안에 같은 따옴표를 사용하므로 3.12 이상 필요) 각 파일을 단독으로 실행할 수 있습니다. (`input()`을 사용하는 파일은 실행 시 값을 입력해야 합니다.)
