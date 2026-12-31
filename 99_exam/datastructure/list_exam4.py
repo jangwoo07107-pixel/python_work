@@ -11,6 +11,8 @@ studentlist = 장동건, 김법룡, 장기용, 이민호, RM, 정국, 지민, �
 7. 슈가와 제이홉의 점수를 추가하세요. (슈가와 제이홉이 저장된 요소에 수정되어 추가되는 것이므로 슈가값과 제이홉의 값은 지워집니다.)
 슈가 : [100, 90, 80]
 홉 : [88, 77]
+8. 슈가의 2번 요소의 점수를 100으로 변경하세요.
+9. 슈가의 모든 점수를 슬라이싱을 이용해서 출력하세요.(슈가의 점수만 출력합니다.)
 '''
 
 studentlist = ["장동건", "김법룡", "장기용", "이민호", "RM", "정국", "지민", "제이홉"]
@@ -47,3 +49,41 @@ print("")
 studentlist.sort()
 # print(studentlist)
 print("5번.", studentlist[3:])
+
+print("")
+print("*"*50)
+print("")
+
+# print(studentlist.index("장기용"))
+studentlist.insert(5,"정우성")
+print("6.번", studentlist)
+
+print("")
+print("*"*50)
+print("")
+
+su_idx = studentlist.index("슈가")
+# print(su_idx)
+hop_idx = studentlist.index("홉")
+# print(hop_idx)
+
+studentlist[3] = [100, 90, 80]
+studentlist[11] = [88, 77]
+print("7.번", studentlist)
+
+print("")
+print("*"*50)
+print("")
+
+# print(studentlist.index([100, 90, 80]))
+studentlist[3][1] = 100
+print("8.번", studentlist)
+
+print("")
+print("*"*50)
+print("")
+
+# print(studentlist[3])
+print("9.번 ", end="")
+for i in studentlist[3]:
+    print(i, end=" ")
